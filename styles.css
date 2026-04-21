@@ -1,0 +1,367 @@
+:root {
+  --bg-dark: #0a0a0a;
+  --bg-surface: #141414;
+  --yellow-main: #ffcc00;
+  --yellow-hover: #e6b800;
+  --text-light: #ffffff;
+  --text-dark: #111111;
+  --text-muted: #888888;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+.highlight {
+  color: var(--yellow-main);
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+  color: var(--text-light);
+}
+
+.header {
+  background-color: var(--yellow-main);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 15px 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-area {
+  display: flex;
+  flex-direction: column; /* Deixa a logo EM CIMA do texto */
+  align-items: flex-start; /* Alinha tudo à esquerda */
+  gap: 5px; /* Dá um espacinho entre a logo e o texto */
+}
+
+.logo-img {
+  height: 45px;
+  width: auto;
+}
+
+.brand-subtitle {
+  font-size: 0.85rem; /* Aumentei um pouco a fonte (era 0.65rem) */
+  color: var(--text-dark);
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-menu a:not(.btn) {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.3s;
+}
+
+.nav-menu a:not(.btn):hover {
+  opacity: 0.6;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background-color: var(--yellow-main);
+  color: var(--text-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--text-light);
+  color: var(--bg-dark);
+}
+
+.btn-dark {
+  background-color: var(--bg-dark);
+  color: var(--yellow-main);
+}
+
+.btn-dark:hover {
+  background-color: var(--text-dark);
+  color: var(--text-light);
+}
+
+.hero {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: url("background.jpg") center/cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 10, 10, 0.7),
+    rgba(10, 10, 10, 1)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #cccccc;
+  margin-bottom: 40px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+}
+
+.grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.courses {
+  background-color: var(--bg-dark);
+}
+
+.card {
+  padding: 50px 30px;
+  border-radius: 12px;
+  transition: transform 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card-yellow {
+  background-color: var(--yellow-main);
+  color: var(--text-dark);
+}
+
+.card-yellow h3 {
+  color: var(--text-dark);
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.card-yellow p {
+  color: #333333;
+  font-weight: 500;
+}
+
+.card-yellow .card-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.card-dark {
+  background-color: var(--bg-surface);
+  color: var(--text-light);
+  border: 2px solid var(--yellow-main);
+}
+
+.card-dark h3 {
+  color: var(--yellow-main);
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.card-dark p {
+  color: var(--text-muted);
+}
+
+.card-dark .card-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.badge {
+  position: absolute;
+  top: -14px;
+  right: 20px;
+  background-color: var(--yellow-main);
+  color: var(--text-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 30px;
+  text-transform: uppercase;
+}
+
+.team {
+  background-color: var(--yellow-main);
+}
+
+.team .section-title {
+  color: var(--text-dark);
+}
+
+.teacher-card {
+  background-color: var(--bg-dark);
+  border-radius: 16px;
+  padding: 40px 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.teacher-image-wrapper {
+  flex-shrink: 0;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  padding: 4px;
+  background: var(--yellow-main);
+}
+
+.teacher-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--bg-dark);
+}
+
+.teacher-info h3 {
+  font-size: 1.6rem;
+  margin-bottom: 5px;
+  color: var(--text-light);
+}
+
+.role {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--yellow-main);
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.teacher-info p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.footer {
+  background-color: var(--bg-dark);
+  padding: 80px 0 30px;
+  text-align: center;
+}
+
+.footer h2 {
+  margin-bottom: 15px;
+  color: var(--text-light);
+}
+
+.footer p {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+.copyright {
+  margin-top: 50px !important;
+  font-size: 0.8rem;
+  border-top: 1px solid #222;
+  padding-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  .brand-area {
+    display: flex;
+    flex-direction: row; /* <-- A MÁGICA ACONTECE AQUI: Força a ficar lado a lado */
+    align-items: center; /* Alinha o texto com o meio da logo */
+    gap: 15px; /* Define o espaço entre a logo e a palavra MUSICALIZAÇÃO */
+  }
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .teacher-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .grid-2x2 {
+    grid-template-columns: 1fr;
+  }
+}
