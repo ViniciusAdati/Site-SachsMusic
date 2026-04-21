@@ -2,30 +2,35 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-width=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sachs Music | Aulas de Música</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap"
       rel="stylesheet"
     />
   </head>
   <body>
     <header class="header">
       <div class="container header-content">
-        <div class="brand-area">
-          <a href="#">
-            <img src="logo.png" alt="Sachs Music Logo" class="logo-img" />
-          </a>
-          <span class="brand-subtitle"
-            >MUSICALIZAÇÃO &nbsp;♪&nbsp; CANTO &nbsp;♪&nbsp; TÉCNICA VOCAL</span
-          >
-        </div>
+        <a href="#" class="brand-area">
+          <img src="/assets/logo.png" alt="Sachs Music Logo" class="logo-img" />
+          <span class="brand-subtitle">
+            MUSICALIZAÇÃO &nbsp;♪&nbsp; CANTO &nbsp;♪&nbsp; TÉCNICA VOCAL
+          </span>
+        </a>
 
         <nav class="nav-menu">
           <a href="#cursos">Cursos</a>
           <a href="#professoras">Professoras</a>
-          <a href="#contato" class="btn btn-dark">Agendar Aula</a>
+          <a
+            href="https://wa.me/5519983377523"
+            target="_blank"
+            class="btn btn-dark"
+            >Agendar Aula</a
+          >
         </nav>
       </div>
     </header>
@@ -34,13 +39,13 @@
       <div class="hero-overlay"></div>
       <div class="container hero-content">
         <h1>
-          Sua voz. Seu ritmo.<br /><span class="highlight">Sua arte.</span>
+          Sua voz. Seu ritmo.<br /><span class="highlight-dark">Sua arte.</span>
         </h1>
         <p>
           Especialistas em Canto/Técnica Vocal, Musicalização Infantil e um
-          núcleo exclusivo dedicado ao Canto Japonês e Anime Songs
+          núcleo exclusivo dedicado ao Canto Japonês e Anime Songs.
         </p>
-        <a href="#cursos" class="btn btn-primary">Conheça nossos métodos</a>
+        <a href="#cursos" class="btn btn-dark btn-lg">Conheça nossos métodos</a>
       </div>
     </section>
 
@@ -95,7 +100,11 @@
         <div class="grid-2">
           <div class="teacher-card">
             <div class="teacher-image-wrapper">
-              <img src="Ca.jpeg" alt="Gislayne Sachs" class="teacher-img" />
+              <img
+                src="/assets/Ca.jpeg"
+                alt="Gislayne Sachs"
+                class="teacher-img"
+              />
             </div>
             <div class="teacher-info">
               <h3>Gislayne Sachs</h3>
@@ -112,7 +121,11 @@
 
           <div class="teacher-card">
             <div class="teacher-image-wrapper">
-              <img src="Gi.jpeg" alt="Capricy Sachs" class="teacher-img" />
+              <img
+                src="/assets/Gi.jpeg"
+                alt="Capricy Sachs"
+                class="teacher-img"
+              />
             </div>
             <div class="teacher-info">
               <h3>Capricy Sachs</h3>
@@ -133,13 +146,49 @@
 
     <footer id="contato" class="footer">
       <div class="container">
-        <h2>Pronto para despertar sua musicalidade?</h2>
+        <h2 class="highlight">Pronto para despertar sua musicalidade?</h2>
         <p>Entre em contato para saber sobre valores e horários disponíveis.</p>
-        <a href="#" class="btn btn-primary">Falar pelo WhatsApp</a>
+
+        <div class="contact-actions">
+          <a
+            href="https://wa.me/5519983377523"
+            target="_blank"
+            class="btn btn-primary btn-lg"
+          >
+            💬 WhatsApp
+          </a>
+          <a
+            href="https://www.instagram.com/sachs.music/"
+            target="_blank"
+            class="btn btn-dark btn-lg"
+          >
+            📸 Instagram
+          </a>
+        </div>
+
         <p class="copyright">
-          &copy; 2024 Sachs Music. Todos os direitos reservados.
+          &copy; 2026 Sachs Music. Todos os direitos reservados.
         </p>
       </div>
     </footer>
+
+    <a
+      href="https://wa.me/5519983377523"
+      target="_blank"
+      class="whatsapp-float"
+      aria-label="Falar no WhatsApp"
+    >
+      <svg
+        viewBox="0 0 32 32"
+        width="34"
+        height="34"
+        fill="currentColor"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M16.002 2.185C8.366 2.185 2.158 8.393 2.158 16.03c0 2.45.637 4.846 1.848 6.945L2.184 29.84l7.026-1.845a13.784 13.784 0 0 0 6.792 1.785h.005c7.636 0 13.844-6.208 13.844-13.844 0-3.702-1.442-7.181-4.059-9.799s-6.095-4.053-9.79-4.053Zm0 23.284h-.005a11.455 11.455 0 0 1-5.842-1.603l-.42-.25-4.341 1.14 1.158-4.23-.274-.436A11.444 11.444 0 0 1 4.5 16.03c0-6.347 5.166-11.514 11.513-11.514 3.076 0 5.967 1.198 8.143 3.374s3.372 5.067 3.372 8.141c-.001 6.348-5.167 11.514-11.515 11.514v-.076Zm6.31-8.625c-.346-.174-2.049-1.01-2.366-1.127-.317-.116-.548-.174-.778.174-.231.348-.893 1.127-1.095 1.358-.201.232-.403.261-.75.087-.346-.174-1.46-.539-2.784-1.718-.103-.092-.204-.19-.304-.294-1.03-1.066-1.393-1.52-1.393-1.868 0-.317.159-.49.332-.663.156-.156.346-.405.518-.607.174-.203.232-.348.346-.58.115-.232.058-.435-.028-.608-.087-.174-.778-1.882-1.066-2.576-.282-.676-.566-.584-.778-.595l-.663-.012c-.231 0-.604.087-.921.435-.317.348-1.209 1.187-1.209 2.895 0 1.708 1.238 3.359 1.411 3.59.174.232 2.458 3.753 5.957 5.213 2.378.992 3.238 1.052 3.824.872.673-.207 2.049-.838 2.337-1.649.288-.81.288-1.505.201-1.649-.085-.144-.316-.231-.661-.405Z"
+        />
+      </svg>
+    </a>
   </body>
 </html>
