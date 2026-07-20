@@ -1,5 +1,4 @@
 :root {
-  /* Paleta Modernizada */
   --yellow-main: #ffcc00;
   --yellow-hover: #e6b800;
   --yellow-light: #fff0b3;
@@ -9,7 +8,6 @@
   --text-light: #f3f4f6;
   --text-dark: #030712;
   --text-muted: #9ca3af;
-
   --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   --shadow-lg: 0 10px 25px -3px rgba(0, 0, 0, 0.3);
 }
@@ -48,10 +46,13 @@ h3 {
 .highlight-dark {
   color: var(--bg-dark);
   background-color: var(--text-light);
-  padding: 0 10px;
-  border-radius: 4px;
+  padding: 12px 25px;
+  border-radius: 8px;
   display: inline-block;
-  margin-top: 5px;
+  margin-top: 10px;
+  box-shadow: var(--shadow-sm);
+  font-size: 1.4rem;
+  line-height: 1.5;
 }
 
 .section {
@@ -76,7 +77,6 @@ h3 {
   border-radius: 2px;
 }
 
-/* ================= HEADER ================= */
 .header {
   background-color: var(--yellow-main);
   position: sticky;
@@ -133,7 +133,6 @@ h3 {
   opacity: 0.6;
 }
 
-/* ================= BOTOES ================= */
 .btn {
   display: inline-flex;
   justify-content: center;
@@ -148,7 +147,7 @@ h3 {
   text-transform: uppercase;
   letter-spacing: 0.5px;
   border: none;
-  gap: 8px; /* Espaço para o ícone */
+  gap: 8px;
 }
 
 .btn-lg {
@@ -177,7 +176,6 @@ h3 {
   transform: translateY(-2px);
 }
 
-/* ================= HERO ================= */
 .hero {
   position: relative;
   min-height: calc(100dvh - 80px);
@@ -199,26 +197,46 @@ h3 {
 .hero-content {
   position: relative;
   z-index: 1;
-  max-width: 800px;
+  max-width: 100%;
+  width: 100%;
 }
 
-.hero h1 {
-  font-size: 4.5rem;
-  line-height: 1.1;
+.hero-title {
   margin-bottom: 25px;
+  line-height: 1.2;
+}
+
+.hero-title span {
+  display: block;
+  margin-bottom: 5px;
+  white-space: nowrap;
+}
+
+.hero-title .title-lg {
+  font-size: 4.5rem;
+  font-weight: 800;
+}
+
+.hero-title .title-md {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-title .title-sm {
+  font-size: 2.4rem;
+  font-weight: 600;
 }
 
 .hero p {
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   color: var(--bg-dark);
   font-weight: 600;
   margin-bottom: 40px;
-  max-width: 700px;
+  max-width: 950px;
   margin-left: auto;
   margin-right: auto;
 }
 
-/* ================= GRIDS & CARDS ================= */
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -307,7 +325,6 @@ h3 {
   box-shadow: var(--shadow-sm);
 }
 
-/* ================= EQUIPE ================= */
 .team {
   background-color: var(--bg-dark);
 }
@@ -370,7 +387,6 @@ h3 {
   font-size: 1rem;
 }
 
-/* ================= FOOTER & CONTATO ================= */
 .footer {
   background-color: var(--bg-dark);
   padding: 100px 0 40px;
@@ -405,12 +421,11 @@ h3 {
   margin-bottom: 0 !important;
 }
 
-/* ================= WHATSAPP FLUTUANTE ================= */
 .whatsapp-float {
   position: fixed;
   bottom: 30px;
   right: 30px;
-  background-color: #25d366; /* Cor oficial do WPP */
+  background-color: #25d366;
   color: white;
   width: 65px;
   height: 65px;
@@ -431,10 +446,21 @@ h3 {
   color: white;
 }
 
-/* ================= RESPONSIVIDADE ================= */
 @media (max-width: 992px) {
-  .hero h1 {
-    font-size: 3.5rem;
+  .hero-title span {
+    white-space: normal;
+  }
+  .hero-title .title-lg {
+    font-size: 3.8rem;
+  }
+  .hero-title .title-md {
+    font-size: 2.6rem;
+  }
+  .hero-title .title-sm {
+    font-size: 2.1rem;
+  }
+  .highlight-dark {
+    font-size: 1.2rem;
   }
 }
 
@@ -443,63 +469,65 @@ h3 {
     flex-direction: column;
     gap: 20px;
   }
-
   .nav-menu {
     flex-wrap: wrap;
     justify-content: center;
     gap: 15px;
     width: 100%;
   }
-
   .brand-area {
     flex-direction: row !important;
     justify-content: center;
     width: 100%;
   }
-
   .brand-subtitle {
     font-size: 0.7rem;
     white-space: normal;
   }
-
   .logo-img {
     height: 40px;
   }
-
   .grid-2x2 {
     grid-template-columns: 1fr;
   }
-
   .hero {
     min-height: calc(100dvh - 120px);
     padding: 40px 0;
   }
-
-  .hero h1 {
+  .hero-title span {
+    white-space: normal;
+  }
+  .hero-title .title-lg {
     font-size: 2.8rem;
+  }
+  .hero-title .title-md {
+    font-size: 2rem;
+  }
+  .hero-title .title-sm {
+    font-size: 1.6rem;
+  }
+  .highlight-dark {
+    font-size: 1.1rem;
+    padding: 10px 15px;
   }
   .section-title {
     font-size: 2.2rem;
   }
-
   .teacher-card {
     flex-direction: column;
     align-items: center;
     text-align: center;
     padding: 30px 20px;
   }
-
   .contact-actions {
     flex-direction: column;
     gap: 15px;
   }
-
   .btn {
     width: 100%;
     max-width: 300px;
     margin: 0 auto;
   }
-
   .whatsapp-float {
     bottom: 20px;
     right: 20px;
@@ -513,17 +541,28 @@ h3 {
     font-size: 0.6rem;
     letter-spacing: 0.5px;
   }
-
-  .hero h1 {
+  .hero-title span {
+    white-space: normal;
+  }
+  .hero-title .title-lg {
     font-size: 2.2rem;
   }
-  .hero p {
+  .hero-title .title-md {
+    font-size: 1.6rem;
+  }
+  .hero-title .title-sm {
+    font-size: 1.3rem;
+  }
+  .highlight-dark {
     font-size: 1rem;
+    padding: 8px 12px;
+  }
+  .hero p {
+    font-size: 0.95rem;
   }
   .footer h2 {
     font-size: 2rem;
   }
-
   .card {
     padding: 40px 25px;
   }
